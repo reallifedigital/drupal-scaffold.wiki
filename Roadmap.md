@@ -10,6 +10,7 @@
     * The file sites/default/settings.php is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
     * The file sites/default/settings.local.php is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
     * The file sites/default/services.yml is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
+* Take a step to prevent: The trusted_host_patterns setting is not configured in settings.php. This can lead to security vulnerabilities. It is highly recommended that you configure this. See Protecting against HTTP HOST Header attacks for more information.
 
 **Here is a list of tasks of additions we like to add:**
 
