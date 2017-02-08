@@ -4,6 +4,12 @@
 
 * Add a drupal console generator module (as another project on drupal.org) to scaffold out the base Real Life Digital theme. Task for this project is to add the composer dependency.
 * Instructions in the README for cloning an existing scaffolded site. Perhaps even include a bash script such as `build.sh` which runs composer install and `drush` database pull scripts.
+* Take a step to prevent: Your sites/default/settings.php file must define the $config_directories variable as an array containing the names of directories in which configuration files can be found. It must contain a sync key.
+* Take a step to prevent: Configuration directory: sync The directory is not writable in site status messages.
+* Take steps to prevent:
+    * The file sites/default/settings.php is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
+    * The file sites/default/settings.local.php is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
+    * The file sites/default/services.yml is not protected from modifications and poses a security risk. You must change the file's permissions to be non-writable.
 
 **Here is a list of tasks of additions we like to add:**
 
