@@ -3,6 +3,7 @@
 **Here is a list of tasks of additions we need to add:**
 
 * Add a drupal console generator module (as another project on drupal.org) to scaffold out the base Real Life Digital theme. Task for this project is to add the composer dependency.
+* Add a drupal console generator for drush aliases file creation and db push/pull script generation.
 * Instructions in the README for cloning an existing scaffolded site. Perhaps even include a bash script such as `build.sh` which runs composer install and `drush` database pull scripts.
 * Take a step to prevent: Your sites/default/settings.php file must define the $config_directories variable as an array containing the names of directories in which configuration files can be found. It must contain a sync key.
 * Take a step to prevent: Configuration directory: sync The directory is not writable in site status messages.
